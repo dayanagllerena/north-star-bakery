@@ -50,3 +50,21 @@ footer a { color: var(--cream); }
   main > section:first-of-type { flex-basis: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+button[aria-pressed="true"] {
+  background: var(--brown);
+  color: var(--cream);
+}
+
+[aria-invalid="true"] {
+  border: 2px solid var(--brown);
+}
+
+span[id$="-error"] {
+  color: var(--brown);
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+[role="status"] {
+  font-weight: bold;
+}
